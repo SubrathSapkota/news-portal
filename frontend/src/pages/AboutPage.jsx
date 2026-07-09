@@ -43,18 +43,18 @@ export default function AboutPage() {
   return (
     <div className="animate-fade-in">
       {/* Hero */}
-      <div className="bg-primary text-white">
-        <div className="max-w-7xl mx-auto px-6 py-20 md:py-28">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/40 mb-4">
+      <div className="bg-blue-700 text-white">
+        <div className="max-w-7xl mx-auto px-6 py-12 md:py-16">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/50 mb-4">
             About Us
           </p>
           <h1 className="font-serif text-4xl md:text-6xl font-bold leading-tight max-w-3xl mb-6">
             The future of news is intelligent, honest, and fast.
           </h1>
-          <p className="text-white/60 text-lg md:text-xl leading-relaxed max-w-2xl">
-            The AI News was founded on a simple premise — artificial
-            intelligence, guided by human values, can deliver better journalism
-            than either alone.
+          <p className="text-white/70 text-lg md:text-xl leading-relaxed max-w-2xl">
+            Real-time intelligence. Verified facts. Zero noise. We cover the
+            world so you never miss what matters — powered by AI, held to
+            human standards.
           </p>
         </div>
       </div>
