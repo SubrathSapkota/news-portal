@@ -22,23 +22,18 @@ const SECTIONS = [
     content: `To the fullest extent permitted by law, The AI News shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of or inability to use the Platform or its content. The Platform and all content are provided on an "as is" and "as available" basis without warranties of any kind. We do not warrant that the Platform will be uninterrupted, error-free, or free of viruses or other harmful components. Your sole remedy for dissatisfaction is to stop using the Platform.`,
   },
   {
-    id: "privacy",
-    title: "5. Privacy and Data Usage",
-    content: `Your use of the Platform is also governed by our Privacy Policy, which is incorporated into these Terms by reference. We collect and process data in accordance with applicable data protection laws. By using the Platform, you consent to the collection, processing, and use of your information as described in the Privacy Policy. We may use anonymised usage data to improve our AI editorial systems and personalise content recommendations. We do not sell your personal data to third parties.`,
-  },
-  {
     id: "third-party",
-    title: "6. Third-Party Links and Services",
+    title: "5. Third-Party Links and Services",
     content: `The Platform may contain links to third-party websites or services that are not owned or controlled by The AI News. We have no control over, and assume no responsibility for, the content, privacy policies, or practices of any third-party websites or services. We do not warrant the offerings of any third parties or their websites. You acknowledge and agree that The AI News shall not be responsible or liable for any damage or loss caused in connection with the use of any third-party content, goods, or services.`,
   },
   {
     id: "changes",
-    title: "7. Changes to Terms",
+    title: "6. Changes to Terms",
     content: `We reserve the right to modify these Terms at any time at our sole discretion. We will provide notice of significant changes by updating the "Last Updated" date at the top of this page and, where appropriate, by notifying users via the Platform. Your continued use of the Platform after any changes constitutes your acceptance of the revised Terms. We encourage you to review these Terms periodically. If you do not agree to the revised Terms, you must stop using the Platform.`,
   },
   {
     id: "governing-law",
-    title: "8. Governing Law",
+    title: "7. Governing Law",
     content: `These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which The AI News operates, without regard to its conflict of law provisions. Any disputes arising under or in connection with these Terms shall be subject to the exclusive jurisdiction of the competent courts of that jurisdiction. If any provision of these Terms is found to be unenforceable, the remaining provisions shall remain in full force and effect.`,
   },
 ];
