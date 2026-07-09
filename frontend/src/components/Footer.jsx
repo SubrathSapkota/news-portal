@@ -17,7 +17,7 @@ const COMPANY_LINKS = [
   { label: "Contact", href: "#" },
   { label: "Careers", href: "#" },
   { label: "Privacy Policy", href: "#" },
-  { label: "Terms of Service", href: "#" },
+  { label: "Terms of Service", to: "/terms" },
 ];
 
 export default function Footer() {
@@ -78,12 +78,21 @@ export default function Footer() {
             <ul className="list-none p-0 m-0 space-y-2.5">
               {COMPANY_LINKS.map((link) => (
                 <li key={link.label}>
-                  <a
-                    href={link.href}
-                    className="text-sm text-white/60 hover:text-white transition-colors no-underline"
-                  >
-                    {link.label}
-                  </a>
+                  {link.to ? (
+                    <Link
+                      to={link.to}
+                      className="text-sm text-white/60 hover:text-white transition-colors no-underline"
+                    >
+                      {link.label}
+                    </Link>
+                  ) : (
+                    <a
+                      href={link.href}
+                      className="text-sm text-white/60 hover:text-white transition-colors no-underline"
+                    >
+                      {link.label}
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>
