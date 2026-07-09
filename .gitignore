@@ -18,6 +18,9 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# Cursor MCP config (contains API tokens — keep local only)
+.cursor/mcp.json
 *.swp
 *.swo
 *~
